@@ -1,0 +1,5 @@
+THE 07:00 SOLANA SWEEP
+1 Health: Helius priority fees + Solana status. Fees >5x 7d median or status down = INFRA alert, stop.
+2 Regime: Pyth SOL/BTC 24h, realized vol, Drift funding -> RISK-ON/NEUTRAL/OFF; thresholds scale by regime.
+3 Flows: stablecoin mint/burn, Wormhole/deBridge inflow, top-50 wallets >$250k (Helius), new pools >$500k TVL (Raydium/Orca), unlocks >1% in 72h.
+Alert only if TWO families agree AND |z|>2.5 vs 30d, or >3% in 1h on 2x volume. Each alert: evidence + invalidation. P1 Telegram now; P2 07:30 digest max 5; dedupe 12h. Log outcomes, weekly re-score.
